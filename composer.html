@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1024, height=1024">
+  <title>THE WORLD — Sunday, November 29, 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1024px; height: 1024px;
+      background: #101014; color: #e8e8e8;
+      font-family: Georgia, serif;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .date-banner {
+      width: 100%; padding: 14px 18px;
+      background: #2a2a3a; color: #f0f0f2;
+      font-size: 38px; letter-spacing: 1px; white-space: nowrap;
+    }
+    .lead-card {
+      padding: 18px 24px; margin: 12px 16px 12px;
+      background: #18181c; border-radius: 8px;
+    }
+    .kicker { color: #e03131; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 6px; }
+    .lead-card h1 { font-size: 30px; color: #f0f0f2; margin-bottom: 8px; line-height: 1.25; }
+    .lead-card p { font-size: 16px; color: #b0b0b4; line-height: 1.45; }
+    .story-grid {
+      flex: 1; margin: 0 16px; display: grid;
+      grid-template-columns: repeat(2, 1fr); gap: 14px;
+      grid-auto-rows: 1fr; min-height: 0;
+    }
+    .story-card {
+      background: #18181c; border-radius: 6px; padding: 14px 18px;
+      display: flex; flex-direction: column; justify-content: center; gap: 8px;
+      min-height: 0; overflow: hidden;
+    }
+    .story-card .kicker { font-size: 12px; margin-bottom: 2px; }
+    .story-card h3 { font-size: 20px; color: #f0f0f2; line-height: 1.25; }
+    .story-card p { font-size: 15px; color: #9a9aa2; line-height: 1.4; }
+    .footer {
+      padding: 12px 18px; display: flex; justify-content: space-between;
+      color: #707078; font-size: 13px; letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="date-banner">THE WORLD — Sunday, November 29, 2026</div>
+
+  <div class="lead-card">
+    <div class="kicker">LEAD · ELECTION</div>
+    <h1>Spain votes in a snap election</h1>
+    <p>The right appears on course for a majority; turnout 68% at 6 p.m., higher than 2023 — the far right may decide who governs.</p>
+  </div>
+
+  <div class="story-grid">
+    <div class="story-card">
+      <div class="kicker">WAR</div>
+      <h3>Hormuz on fire</h3>
+      <p>Iran's Revolutionary Guards say two more tankers struck mines; Washington calls the claim a fabrication; OPEC+ splits and keeps 2027 Q1 output unchanged.</p>
+    </div>
+    <div class="story-card">
+      <div class="kicker">WAR</div>
+      <h3>Ukraine: Zelenskyy rejects US deal</h3>
+      <p>141 of 162 Russian drones downed in the night barrage; strikes kill 10 across the country.</p>
+    </div>
+    <div class="story-card">
+      <div class="kicker">ELECTION</div>
+      <h3>Taiwan final count</h3>
+      <p>KMT keeps Taipei with 53.7%; the DPP doubles its map; the nuclear referendum passes.</p>
+    </div>
+    <div class="story-card">
+      <div class="kicker">DEFENCE</div>
+      <h3>Pakistan sends troops to Saudi Arabia</h3>
+      <p>Houthi missile barrages continue; Saudi defences stop them over Riyadh.</p>
+    </div>
+    <div class="story-card">
+      <div class="kicker">DISASTER</div>
+      <h3>Floods from extreme El Niño</h3>
+      <p>34 killed in Ecuador; a school blast in Kunar, Afghanistan kills 10 students.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>SPAIN VOTES · HORMUZ MINES · OPEC+ RIFT · TAIWAN COUNT</span>
+    <span>01</span>
+  </div>
+</body>
+</html>
