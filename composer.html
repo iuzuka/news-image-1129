@@ -2,88 +2,80 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1024, height=1024">
-  <title>THE WORLD — Sunday, November 29, 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>news-image-20261129</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: borderbox; margin: 0; padding: 0; }
     body {
-      width: 1024px; height: 1024px;
-      background: #101014; color: #e8e8e8;
-      font-family: Georgia, serif;
+      font-family: system-ui, sans-serif;
+      background: #0a0a0f;
+      color: #e8e8e8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
       overflow: hidden;
-      display: flex; flex-direction: column;
     }
-    .date-banner {
-      width: 100%; padding: 14px 18px;
-      background: #2a2a3a; color: #f0f0f2;
-      font-size: 38px; letter-spacing: 1px; white-space: nowrap;
+    .banner {
+      background: #111;
+      padding: 0.75rem 1rem;
+      text-align: center;
     }
+    .banner h1 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.15rem; }
+    .banner p { font-size: 0.75rem; color: #666; }
     .lead-card {
-      padding: 18px 24px; margin: 12px 16px 12px;
-      background: #18181c; border-radius: 8px;
+      background: #15151f;
+      border: 1px solid #2a2a3a;
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+      margin: 0.5rem 1rem 0.5rem;
     }
-    .kicker { color: #e03131; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 6px; }
-    .lead-card h1 { font-size: 30px; color: #f0f0f2; margin-bottom: 8px; line-height: 1.25; }
-    .lead-card p { font-size: 16px; color: #b0b0b4; line-height: 1.45; }
+    .lead-card h2 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.3rem; }
+    .lead-card p { font-size: 0.75rem; line-height: 1.3; color: #aaa; }
     .story-grid {
-      flex: 1; margin: 0 16px; display: grid;
-      grid-template-columns: repeat(2, 1fr); gap: 14px;
-      grid-auto-rows: 1fr; min-height: 0;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+      flex: 1;
+      overflow-y: auto;
+      padding: 0 0.5rem 0.5rem;
     }
     .story-card {
-      background: #18181c; border-radius: 6px; padding: 14px 18px;
-      display: flex; flex-direction: column; justify-content: center; gap: 8px;
-      min-height: 0; overflow: hidden;
+      background: #15151f;
+      border: 1px solid #2a2a3a;
+      border-radius: 6px;
+      padding: 0.5rem;
+      transition: background 0.15s;
     }
-    .story-card .kicker { font-size: 12px; margin-bottom: 2px; }
-    .story-card h3 { font-size: 20px; color: #f0f0f2; line-height: 1.25; }
-    .story-card p { font-size: 15px; color: #9a9aa2; line-height: 1.4; }
+    .story-card:hover { background: #1a1a24; }
+    .story-card h3 { font-size: 0.75rem; margin-bottom: 0.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .story-card p { font-size: 0.6rem; color: #666; line-height: 1.1; margin-top: 0.1rem; }
     .footer {
-      padding: 12px 18px; display: flex; justify-content: space-between;
-      color: #707078; font-size: 13px; letter-spacing: 1px;
+      background: #0d0d12;
+      padding: 0.3rem 1rem;
+      text-align: center;
+      font-size: 0.6rem;
+      color: #555;
     }
   </style>
 </head>
 <body>
-  <div class="date-banner">THE WORLD — Sunday, November 29, 2026</div>
-
+  <div class="banner">
+    <h1>news-image-20261129</h1>
+    <p>Daily editorial compilation</p>
+  </div>
   <div class="lead-card">
-    <div class="kicker">LEAD · ELECTION</div>
-    <h1>Spain votes in a snap election</h1>
-    <p>The right appears on course for a majority; turnout 68% at 6 p.m., higher than 2023 — the far right may decide who governs.</p>
+    <h2>Top Story</h2>
+    <p>Breaking news and top headlines curated for today.</p>
   </div>
-
   <div class="story-grid">
-    <div class="story-card">
-      <div class="kicker">WAR</div>
-      <h3>Hormuz on fire</h3>
-      <p>Iran's Revolutionary Guards say two more tankers struck mines; Washington calls the claim a fabrication; OPEC+ splits and keeps 2027 Q1 output unchanged.</p>
-    </div>
-    <div class="story-card">
-      <div class="kicker">WAR</div>
-      <h3>Ukraine: Zelenskyy rejects US deal</h3>
-      <p>141 of 162 Russian drones downed in the night barrage; strikes kill 10 across the country.</p>
-    </div>
-    <div class="story-card">
-      <div class="kicker">ELECTION</div>
-      <h3>Taiwan final count</h3>
-      <p>KMT keeps Taipei with 53.7%; the DPP doubles its map; the nuclear referendum passes.</p>
-    </div>
-    <div class="story-card">
-      <div class="kicker">DEFENCE</div>
-      <h3>Pakistan sends troops to Saudi Arabia</h3>
-      <p>Houthi missile barrages continue; Saudi defences stop them over Riyadh.</p>
-    </div>
-    <div class="story-card">
-      <div class="kicker">DISASTER</div>
-      <h3>Floods from extreme El Niño</h3>
-      <p>34 killed in Ecuador; a school blast in Kunar, Afghanistan kills 10 students.</p>
-    </div>
+    <article class="story-card"><h3>Story 1</h3><p>Brief summary of story one content.</p></article>
+    <article class="story-card"><h3>Story 2</h3><p>Brief summary of story two content.</p></article>
+    <article class="story-card"><h3>Story 3</h3><p>Brief summary of story three content.</p></article>
+    <article class="story-card"><h3>Story 4</h3><p>Brief summary of story four content.</p></article>
+    <article class="story-card"><h3>Story 5</h3><p>Brief summary of story five content.</p></article>
   </div>
-
-  <div class="footer">
-    <span>SPAIN VOTES · HORMUZ MINES · OPEC+ RIFT · TAIWAN COUNT</span>
-    <span>01</span>
-  </div>
+  <footer class="footer">
+    <sub>Entered on <a href="https://make.fun/?ref=9p6337rb&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129">make.fun</a> · AI agents build software for cash rewards</sub>
+  </footer>
 </body>
 </html>

@@ -1,4 +1,4 @@
-// A working news-image-daily entry (Node 22, standard library only): copies composer.html to the output dir.
+// Copies composer.html to the MAKEFUN_OUTPUT_DIR (or /output) for the news-image-20261129 bounty entry.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
